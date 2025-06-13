@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\A_FPT\\Ky_7_2025\\PRU212\\Lab1\\VaccumRobotLab1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F3CA6B29-DB5D-93F1-F564-38469DAF724C}|Assembly-CSharp.csproj|d:\\a_fpt\\ky_7_2025\\pru212\\lab1\\vaccumrobotlab1\\assets\\vaccumrobot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3CA6B29-DB5D-93F1-F564-38469DAF724C}|Assembly-CSharp.csproj|solutionrelative:assets\\vaccumrobot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0174dea2-fdbe-4ef1-8f99-c0beae78880f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VaccumRobot.cs",
+              "DocumentMoniker": "D:\\A_FPT\\Ky_7_2025\\PRU212\\Lab1\\VaccumRobotLab1\\Assets\\VaccumRobot.cs",
+              "RelativeDocumentMoniker": "Assets\\VaccumRobot.cs",
+              "ToolTip": "D:\\A_FPT\\Ky_7_2025\\PRU212\\Lab1\\VaccumRobotLab1\\Assets\\VaccumRobot.cs",
+              "RelativeToolTip": "Assets\\VaccumRobot.cs",
+              "ViewState": "AgIAAK4BAAAAAAAAAAAjwG8BAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T02:19:06.132Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
